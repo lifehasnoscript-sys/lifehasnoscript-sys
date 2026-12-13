@@ -9,10 +9,10 @@ I build software and the workflows people need to use it. My background is in fl
 | Project | What you can try |
 | --- | --- |
 | **[Mini Break Hoops](https://www.minibreakhoops.com/play)** | Play the live browser basketball game. My current focus is the feel of the shot and the rhythm of getting the ball back. |
-| **[OpsProof](https://lifehasnoscript-sys.github.io/opsproof/)** | Walk through a service-call decision from evidence to human review. The demo uses synthetic data; the [source is public](https://github.com/lifehasnoscript-sys/opsproof). |
+| **[OpsProof](https://lifehasnoscript-sys.github.io/opsproof/)** | Walk through a service-call decision from evidence to human review. The demo uses synthetic data. |
 | **[Open Shelf Archive](https://www.openshelfarchive.com/)** | Browse a public archive of challenged literature, with full-text reading rooms and audio. |
 | **[Ring Velocity](https://apps.apple.com/us/app/ring-velocity/id6757450320)** | Download the physics game I shipped. |
-| **[SKIPWORLD](https://github.com/lifehasnoscript-sys/skipworld-showcase)** | See a visual prototype for a stone-skipping game built around water, timing, and feel. |
+| **[SKIPWORLD](https://skipworld.vercel.app)** | See a visual prototype for a stone-skipping game built around water, timing, and feel. |
 
 I’m open to remote and fractional work in product operations, implementation, and cross-functional delivery.
 
