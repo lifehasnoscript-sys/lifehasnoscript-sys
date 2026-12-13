@@ -1,33 +1,19 @@
 # Corey Ealy
 
-**Builder + Operator | Product Operations | Applied AI | Implementation | 0 to 1 Launches**
+**Product operations, workflow implementation, and software delivery · Memphis, TN**
 
-I build products and the operating systems that get them into the world.
+I build software and the workflows people need to use it. My background is in fleet operations, retail execution, and logistics software support. At Lyft FlexDrive, I helped grow the fleet from zero to more than 100 vehicles. At Agistix, I worked on shipment exceptions and customer handoffs. I bring that same focus on ownership and follow-through to the products I build at [Crate South](https://www.cratesouth.com).
 
-I am a Memphis-based builder and operator. My lane is the messy middle between idea and adoption: finding the real constraint, building a practical path, and carrying the work through launch.
+## Try my work
 
-## Public Proof
+| Project | What you can try |
+| --- | --- |
+| **[Mini Break Hoops](https://www.minibreakhoops.com/play)** | Play the live browser basketball game. My current focus is the feel of the shot and the rhythm of getting the ball back. |
+| **[OpsProof](https://lifehasnoscript-sys.github.io/opsproof/)** | Walk through a service-call decision from evidence to human review. The demo uses synthetic data; the [source is public](https://github.com/lifehasnoscript-sys/opsproof). |
+| **[Open Shelf Archive](https://www.openshelfarchive.com/)** | Browse a public archive of challenged literature, with full-text reading rooms and audio. |
+| **[Ring Velocity](https://apps.apple.com/us/app/ring-velocity/id6757450320)** | Download the physics game I shipped. |
+| **[SKIPWORLD](https://github.com/lifehasnoscript-sys/skipworld-showcase)** | See a visual prototype for a stone-skipping game built around water, timing, and feel. |
 
-| Status | Product | What it shows |
-| --- | --- | --- |
-| LIVE | [Ring Velocity](https://apps.apple.com/us/app/ring-velocity/id6757450320) | A focused physics game shipped on the App Store. |
-| LIVE WEB | [Mini Break Hoops](https://www.minibreakhoops.com) | A playable basketball game with a working web release. |
-| LIVE | [Open Shelf](https://www.openshelfarchive.com) | An evidence-led public archive for challenged literature. |
-| LIVE | [Crate South](https://www.cratesouth.com) | My Greater Memphis product and implementation company. |
+I’m open to remote and fractional work in product operations, implementation, and cross-functional delivery.
 
-## Best-Fit Work
-
-- Product operations and launch execution
-- Applied AI and workflow implementation
-- Solutions architecture and program leadership
-- Zero-to-one product development
-- Business operations and cross-functional delivery
-
-## Connect
-
-- [Selected work](https://www.coreyealy.com/work)
-- [Profile kit](https://www.coreyealy.com/profile)
-- [LinkedIn](https://www.linkedin.com/in/coreyealy)
-- [corey@cratesouth.com](mailto:corey@cratesouth.com)
-
-Private implementation stays private. Public claims stay attached to working proof.
+[Selected work](https://www.coreyealy.com/work) · [Profile kit](https://www.coreyealy.com/profile) · [LinkedIn](https://www.linkedin.com/in/coreyealy) · [Email](mailto:corey@cratesouth.com)
